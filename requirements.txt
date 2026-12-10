@@ -1,19 +1,19 @@
 # Core LangChain
-langchain>=1.0.0
 langchain-core>=0.3.0
 langchain-community>=0.4.0
-langchain-openai>=0.3.0
-langchain-groq>=0.2.0
+langchain-chroma>=0.2.0
 
 # LLM Providers
 openai>=1.0.0
 mistralai>=1.0.0
 
-# Vector Database
-chromadb>=1.0.0
+# Vector Database - Pin to compatible version
+# Using 0.5.x series which is stable with langchain-community
+chromadb>=0.5.0,<1.0.0
 
 # Embedding Models
 sentence-transformers>=4.0.0
+langchain-huggingface>=0.2.0
 
 # Document Loaders
 pypdf>=5.0.0
@@ -33,7 +33,7 @@ python-dotenv>=1.0.0
 numpy>=2.0.0
 
 # API / App Layer
-fastapi<=0.166.0
+fastapi>=0.115.0
 uvicorn>=0.35.0
 
 # UI
@@ -47,5 +47,5 @@ requests>=2.32.0
 arxiv>=4.0.0
 pymupdf>=1.24.0
 
-# Multi-Query Retriever (classic API)
-langchain_classic>=1.1.0
+# Groq for LLM inference
+langchain-groq>=0.2.0
