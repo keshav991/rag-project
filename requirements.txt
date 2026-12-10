@@ -1,52 +1,51 @@
-langchain
-langchain-core
-langchain-community
+# Core LangChain
+langchain>=1.0.0
+langchain-core>=0.3.0
+langchain-community>=0.4.0
+langchain-openai>=0.3.0
+langchain-groq>=0.2.0
 
 # LLM Providers
-
-langchain-openai
-langchain-groq
-openai
-mistralai
+openai>=1.0.0
+mistralai>=1.0.0
 
 # Vector Database
-
-chromadb
+chromadb>=1.0.0
 
 # Embedding Models
+sentence-transformers>=4.0.0
 
-sentence-transformers
-
-# Document Loaders dependencies
-
-pypdf
-unstructured
-beautifulsoup4
-lxml
+# Document Loaders
+pypdf>=5.0.0
+unstructured>=0.18.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+pandas>=2.0.0
 
 # Text Processing
-
-tiktoken
+tiktoken>=0.7.0
+langchain-text-splitters>=0.3.0
 
 # Environment Variables
-
-python-dotenv
+python-dotenv>=1.0.0
 
 # Data Handling
+numpy>=2.0.0
 
-pandas
-numpy
+# API / App Layer
+fastapi<=0.166.0
+uvicorn>=0.35.0
 
-# API / App Layer (optional but common in RAG apps)
-
-fastapi
-uvicorn
-
-# UI (optional)
-
-streamlit
+# UI
+streamlit>=1.30.0
 
 # Utilities
+tqdm>=4.66.0
+requests>=2.32.0
 
-tqdm
-requests
+# ArXiv support
+arxiv>=4.0.0
+pymupdf>=1.24.0
+
+# Multi-Query Retriever (classic API)
+langchain_classic>=1.1.0

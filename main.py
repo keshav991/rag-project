@@ -6,7 +6,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 import os
 load_dotenv()
 pdf_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "document loaders", "GRU.pdf")
-data = PyPDFLoader("docunent loaders/deep_learning.pdf")
+data = PyPDFLoader(pdf_path)
 docs = data.load()
 splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
 chunks = splitter.split_documents(docs)
